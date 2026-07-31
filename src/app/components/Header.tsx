@@ -49,18 +49,14 @@ export function Header({ isDark, onToggle }: HeaderProps) {
         >
           <Heart size={14} fill="white" color="white" />
         </div>
+        {/* CORREGIDO: Usamos 'color' directo en lugar de gradientes con clip para evitar bloques azules */}
         <span
           style={{
             fontFamily: "'Playfair Display', serif",
             fontSize: "20px",
             fontStyle: "italic",
             fontWeight: 600,
-            background: isDark
-              ? "linear-gradient(135deg, #00c8ff 0%, #0077ff 100%)"
-              : "linear-gradient(135deg, #0066bb 0%, #0033aa 100%)",
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-            backgroundClip: "text",
+            color: isDark ? "#00c8ff" : "#0044aa",
             letterSpacing: "-0.3px",
           }}
         >
