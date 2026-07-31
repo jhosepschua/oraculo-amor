@@ -151,12 +151,8 @@ export default function App() {
               fontSize: "32px",
               fontWeight: 700,
               fontStyle: "italic",
-              background: isDark
-                ? "linear-gradient(135deg, #00c8ff 0%, #0066ff 60%, #00aaee 100%)"
-                : "linear-gradient(135deg, #0088cc 0%, #0044aa 60%, #0066cc 100%)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
+              // CORREGIDO: Usamos color sólido directo en lugar de degradado con clip para evitar bloques azules
+              color: isDark ? "#00c8ff" : "#0044aa",
               lineHeight: 1.2,
               margin: 0,
             }}
